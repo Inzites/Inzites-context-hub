@@ -1,39 +1,35 @@
 ---
 name: icp
-description: Ihanneasiakas: keneen kohdistetaan ja mitkä rajataan pois
-owner: Toimitusjohtaja + myyntijohto
-updated: YYYY-MM-DD
-review_by: YYYY-MM-DD
-sources: []
+description: Inzitesin ihanneasiakas ja rajaukset (luonnos, vahvistetaan kaupoista)
+owner: Ilkka
+updated: 2026-12-11
+review_by: 2027-03-31
+sources: [Ilkan positiointi]
+status: luonnos
 ---
 
 # Ihanneasiakas (ICP)
 
 ## Yritys
-- Toimiala:
-- Koko (henkilöstö / liikevaihto):
-- Maantiede:
-- Kasvuvaihe:
+- Toimiala: B2B SaaS ja muut B2B-palveluyritykset
+- Koko: TÄYDENNÄ (henkilöstö / ARR)
+- Maantiede: Pohjoismaat, kansainväliset kasvutavoitteet
+- Kasvuvaihe: rahoitettu scale-up
 
 ## Tilanne ja laukaisijat
-<!-- Mikä tapahtuma tai tilanne saa heidät liikkeelle? Esim. rahoituskierros, uusi johtaja, epäonnistunut järjestelmä. -->
--
+<!-- Vahvista oikeista kaupoista ja keskusteluista. -->
+- TÄYDENNÄ: esim. rahoituskierros, uusi kasvujohtaja, liidimäärät kasvavat mutta kauppa ei
+- TÄYDENNÄ: esim. tekoälyä on kokeiltu irrallisina työkaluina ilman tulosta
 
 ## Ostajaroolit
-<!-- Linkitä personas/-tiedostoihin. -->
-- Päättäjä:
-- Käyttäjä:
-- Vaikuttaja:
-
-## Hyvä asiakas tunnistetaan siitä, että
--
+- Päättäjä: TÄYDENNÄ (toimitusjohtaja / CRO / CMO?)
+- Käyttäjä: markkinointi- ja myyntitiimi
+- Vaikuttaja: RevOps
 
 ## Rajaukset: emme tavoittele
--
-
-## Näyttö
-<!-- Mihin ICP perustuu: voitetut kaupat, parhaat asiakkaat, churn. -->
--
+- Yrityksiä, jotka hakevat pelkkää HubSpot-jälleenmyyjää tai lisenssikumppania
+- TÄYDENNÄ
 
 ## Avoimet kysymykset
--
+- Mikä on alaraja koolle, jolla kasvumoottori maksaa itsensä takaisin?
+- Ovatko pienemmät yritykset (verkkosivu + liikenne -palvelu) oma ICP:nsä?

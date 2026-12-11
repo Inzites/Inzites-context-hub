@@ -2,4 +2,5 @@
 
 | Päivä | Tiedosto | Muutos | Syy / näyttö | Hyväksyjä |
 | --- | --- | --- | --- | --- |
-| YYYY-MM-DD | README.md | Kontekstikerros perustettu | Käyttöönotto | |
+| 2026-12-11 | README.md | Kontekstikerros perustettu pohjasta | Käyttöönotto | Ilkka |
+| 2026-12-11 | company, icp, offering, messaging, rules, voice, thought-leadership | Ensimmäiset luonnokset inzites.comin ja playbookin pohjalta | Olemassa oleva materiaali | |
