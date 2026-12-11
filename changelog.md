@@ -5,3 +5,4 @@
 | 2026-12-11 | README.md | Kontekstikerros perustettu pohjasta | Käyttöönotto | Ilkka |
 | 2026-12-11 | company, icp, offering, messaging, rules, voice, thought-leadership | Ensimmäiset luonnokset inzites.comin ja playbookin pohjalta | Olemassa oleva materiaali | |
 | 2026-12-11 | brand-story, product-story | Tarinat Ilkan vastausten pohjalta | Ilkan vastaukset 8 kysymykseen | |
+| 2026-12-11 | customer-taste, buyer-language | Ensimmäinen versio ulkoisista signaaleista | 11 julkista lähdettä, ks. customer-taste.md | |
